@@ -3,7 +3,7 @@
 Requirements Engineering and Design project developed for the **Software Engineering 2** course at **Politecnico di Milano**.
 
 * **University:** Politecnico di Milano — Department of Electronics, Information and Bioengineering (DEIB)
-* **Advisor:** Prof. Matteo Giovanni Rossi
+* **Professor:** Prof. Matteo Giovanni Rossi
 * **Authors:** [Gabriele Martorano](https://github.com/gabrielemartorano04) & [Luca Lorusso](https://github.com/Luc4Lo)
 
 ---
