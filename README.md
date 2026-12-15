@@ -1,21 +1,16 @@
 # 🚴 Best Bike Paths (BBP) — Software Engineering II Project (A.Y. 2025–2026)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-gabrielemartorano04.github.io-d95d16?style=flat-square)](https://gabrielemartorano04.github.io/)
-[![Domain](https://img.shields.io/badge/Domain-Requirements_%26_Architecture-111318?style=flat-square)](#)
-[![Verification](https://img.shields.io/badge/Formal_Spec-Alloy_Analyzer-262a34?style=flat-square)](#)
-[![A.Y.](https://img.shields.io/badge/A.Y.-2025--2026-3f4654?style=flat-square)](#)
-
-> **Course:** Software Engineering 2 (Politecnico di Milano) · **Authors:** [Gabriele Martorano](https://github.com/gabrielemartorano04) & [Luca Lorusso](https://github.com/Luc4Lo) · **Deliverables:** [RASDv1.pdf](./DeliveryFolder/RASDv1.pdf) · [DDv1.pdf](./DeliveryFolder/DDv1.pdf)
-
 Requirements Engineering and Design project developed for the **Software Engineering 2** course at **Politecnico di Milano**.
 
 * **University:** Politecnico di Milano — Department of Electronics, Information and Bioengineering (DEIB)
+* **Course:** Software Engineering 2
 * **Professor:** Prof. Matteo Giovanni Rossi
 * **Authors:** [Gabriele Martorano](https://github.com/gabrielemartorano04) & [Luca Lorusso](https://github.com/Luc4Lo)
+* **Deliverables:** [RASDv1.pdf](./DeliveryFolder/RASDv1.pdf) · [DDv1.pdf](./DeliveryFolder/DDv1.pdf)
 
 ---
 
-## 📋 Project Overview
+## 🎯 Project Overview
 
 Best Bike Paths (BBP) is a software system designed to support cyclists in creating, evaluating, and browsing an inventory of urban bike paths. The platform aggregates user-generated data and automatically collected sensor information to build a shared, reliable representation of the bike path network.
 
@@ -24,6 +19,13 @@ Best Bike Paths (BBP) is a software system designed to support cyclists in creat
 * **Manual & Automated Reporting:** Users can manually report street conditions and obstacles. Alternatively, they can activate an "Automated Mode" where the mobile client utilizes the smartphone's GPS, accelerometer, and gyroscope to infer the presence of anomalies like potholes.
 * **Mandatory Validation Workflow:** Data gathered automatically through device sensors must be explicitly reviewed, confirmed, or corrected by the user before it is published to the community dataset.
 * **Path Search & Ranking:** Any user, including unregistered guests, can specify an origin and destination to view available bike paths on an interactive map. BBP evaluates feasible routes using a "Path Score," which ranks alternatives based on path effectiveness and the published reports of obstacles and road conditions.
+
+---
+
+## 🛠️ Tools & Modeling Stack
+
+* **Formal Verification:** Alloy Analyzer
+* **Design & Specification:** UML, RASD & DD Specifications
 
 ---
 
@@ -50,7 +52,7 @@ To guarantee the logical consistency of the reporting system, the project includ
 
 ---
 
-## 📁 Repository Structure
+## 📂 Repository Structure
 
 ```text
 .
@@ -59,11 +61,3 @@ To guarantee the logical consistency of the reporting system, the project includ
 │   └── DDv1.pdf            # Architectural Design Document
 └── README.md               # Project documentation
 ```
-
----
-
-<p align="center">
-  Featured in <a href="https://gabrielemartorano04.github.io/"><strong>Gabriele Martorano's Engineering Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/gabrielemartorano/">LinkedIn</a> ·
-  <a href="https://github.com/gabrielemartorano04">GitHub</a>
-</p>
